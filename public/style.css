@@ -4,6 +4,22 @@
     padding: 0;
 }
 
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+a{
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    text-decoration: none; 
+}
+
 /* Header */
 header{
     background-color: rgb(222, 227, 231);
@@ -52,6 +68,8 @@ nav ul a{
     gap: 10px;
     padding: 10px;
     border: solid 1px;
+    border-radius: 10px;
+    background-color: rgba(193, 196, 197, 0.548);
 }
 
 /* Rodapé */
@@ -64,22 +82,12 @@ footer{
 }
  #artigo-principal img{
     width: 60%;
+    
  }
 #artigo-secundario img{
     width: 80%;
+    margin: 0 auto;
  }
 
- @media (max-width: 768px) {
-#artigo-secundario{
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-content: start;
-}
-#artigo-principal{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    width: 100%;
-}
-}
+
 

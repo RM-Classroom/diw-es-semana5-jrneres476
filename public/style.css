@@ -34,20 +34,20 @@ nav ul a{
 
 #artigo-principal{
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    margin: 10px;
 }
 
 #artigo-secundario{
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap; 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    justify-content: start;
 }
 
 .artigo{
     display: flex;
     flex-wrap: wrap;
-    width: 30%;
     margin: 10px;
     gap: 10px;
     padding: 10px;
@@ -62,5 +62,24 @@ footer{
     align-items: center;
     justify-content: center;
 }
+ #artigo-principal img{
+    width: 60%;
+ }
+#artigo-secundario img{
+    width: 80%;
+ }
 
+ @media (max-width: 768px) {
+#artigo-secundario{
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: start;
+}
+#artigo-principal{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+}
 
